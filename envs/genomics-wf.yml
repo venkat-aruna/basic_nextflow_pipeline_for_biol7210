@@ -1,0 +1,10 @@
+name: genomics-wf
+channels:
+  - bioconda
+  - conda-forge
+  - defaults
+dependencies:
+  - assembly-stats
+  - prokka
+  - seqkit
+  - blast=2.2.*
